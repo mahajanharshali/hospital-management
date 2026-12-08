@@ -1,1 +1,2 @@
-HHospital Management System
+Hospital Management System
+Pages:Doctor,Nurse,Home
